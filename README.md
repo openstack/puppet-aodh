@@ -1,12 +1,9 @@
-Team and repository tags
-========================
-
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-aodh.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
-
-<!-- Change things from this point on -->
-
 AODH
 ====
+
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-aodh.svg)
+
+<!-- Change things from this point on -->
 
 #### Table of Contents
 
