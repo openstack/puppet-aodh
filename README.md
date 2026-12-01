@@ -1,5 +1,5 @@
-AODH
-====
+puppet-apdh
+===========
 
 ![Repository tags](https://governance.openstack.org/tc/badges/puppet-aodh.svg)
 
